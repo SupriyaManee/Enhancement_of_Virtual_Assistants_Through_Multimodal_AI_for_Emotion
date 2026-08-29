@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Environments and Virtualenv
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+emotion_recommendation_system/venv/
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Media / Uploaded files during runtime
+emotion_recommendation_system/media/temp_audio/*
+!emotion_recommendation_system/media/temp_audio/.gitkeep
+emotion_recommendation_system/media/voice_samples/*
+!emotion_recommendation_system/media/voice_samples/.gitkeep
+emotion_recommendation_system/media/voice_uploads/*
+!emotion_recommendation_system/media/voice_uploads/.gitkeep
+
+# Large datasets / archives (>100MB exceeds GitHub push limits)
+*.rar
+*.zip
+*.tar.gz
+*.7z
+datasets.rar
+emotion_recommendation_system/datasets.rar
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
